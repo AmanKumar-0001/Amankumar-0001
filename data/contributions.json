@@ -1,6 +1,6 @@
 {
   "username": "AmanKumar-0001",
-  "generated_at": "2026-11-30T08:48:44Z",
+  "generated_at": "2026-12-01T16:23:54Z",
   "total_contributions": 24,
   "current_streak": 0,
   "longest_streak": 3,
@@ -10,11 +10,6 @@
     "count": 7
   },
   "monthly": [
-    {
-      "month": "2025-12",
-      "label": "Dec",
-      "count": 0
-    },
     {
       "month": "2026-01",
       "label": "Jan",
@@ -69,6 +64,11 @@
       "month": "2026-11",
       "label": "Nov",
       "count": 24
+    },
+    {
+      "month": "2026-12",
+      "label": "Dec",
+      "count": 0
     }
   ],
   "days": [
